@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 3</title>
+
+    <style type="text/css">
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: bisque;
+        }
+        #wrapper{
+            width: 70%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            min-height: 100px;
+            background-color: aqua;
+        }
+        #logo-div{
+            display: flex;
+            flex-direction: column;
+            background-color: aliceblue;
+            margin-bottom: 10px;
+            width: 100%;
+            min-height: 50px;
+            justify-content: center;
+            padding-left: 2%;
+        }
+        #body-div{
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            min-height: 800px;
+            margin-bottom: 10px;
+            background-color: aqua;
+        }
+        #left-div{
+            display: flex;
+            flex-direction: column;
+            flex-basis: 30%;
+            
+        }
+        #sidebar-div{
+            width: 100%;
+            min-height: 50px;
+            line-height: 50px;
+            
+        }
+         #nav-div{
+            width: 100%;
+            min-height: 50px;
+            line-height: 50px;
+
+        }
+        #right-div{
+            display: flex;
+            flex-direction: column;
+            flex-basis: 70%;
+            
+        }
+        #header-banner-div{
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            min-height: 200px;
+            align-items: center;
+            justify-content: center;
+            background-color: aliceblue;
+            margin-bottom: 10px;
+        }
+        #body-area-div{
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            min-height: 600px;
+            align-items: center;
+            justify-content: center;
+            background-color: aliceblue;
+        }
+        #footer-div{
+            width: 100%;
+            min-height: 100px;
+            line-height: 100px;
+            text-align: center;
+            background-color: aliceblue;
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="wrapper">
+        <div id="logo-div">
+            Logo
+        </div>
+        <div id="body-div">
+            <div id="left-div">
+                <div id="sidebar-div">
+                    Sidebar
+                </div>
+                <div id="nav-div">
+                    Navigation
+                </div>
+            </div>
+            <div id="right-div">
+                <div id="header-banner-div">
+                    Header/Banner
+                </div>
+                <div id="body-area-div">
+                    Body Area
+                </div>
+            </div>
+        </div>
+        <div id="footer-div">
+            Footer
+        </div>
+    </div>
+</body>
+</html>
